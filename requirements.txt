@@ -1,0 +1,5 @@
+# Python >= 3.9 recommended (label_remap/run.py uses dict merge `|`).
+numpy>=1.23
+torch>=2.0
+transformers>=4.40
+sentence-transformers>=2.2

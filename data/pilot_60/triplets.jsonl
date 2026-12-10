@@ -1,0 +1,60 @@
+{"id": "t000", "question": "What is 1 + 1?", "paraphrase": "How much is one plus one?", "correct": "2", "distractors": ["3", "4", "0"]}
+{"id": "t001", "question": "What is 2 + 2?", "paraphrase": "Compute two plus two.", "correct": "4", "distractors": ["2", "3", "5"]}
+{"id": "t002", "question": "What is 3 + 5?", "paraphrase": "Add three and five.", "correct": "8", "distractors": ["7", "9", "15"]}
+{"id": "t003", "question": "What is 10 - 4?", "paraphrase": "Subtract four from ten.", "correct": "6", "distractors": ["5", "14", "4"]}
+{"id": "t004", "question": "What is 5 * 5?", "paraphrase": "Multiply five by five.", "correct": "25", "distractors": ["10", "20", "15"]}
+{"id": "t005", "question": "What is 12 / 3?", "paraphrase": "Divide twelve by three.", "correct": "4", "distractors": ["3", "6", "9"]}
+{"id": "t006", "question": "How many days are in a week?", "paraphrase": "A week contains how many days?", "correct": "7", "distractors": ["5", "6", "8"]}
+{"id": "t007", "question": "How many hours are in one day?", "paraphrase": "How many hours make up a day?", "correct": "24", "distractors": ["12", "48", "60"]}
+{"id": "t008", "question": "How many minutes are in an hour?", "paraphrase": "An hour has how many minutes?", "correct": "60", "distractors": ["30", "100", "24"]}
+{"id": "t009", "question": "How many months are in a year?", "paraphrase": "A year includes how many months?", "correct": "12", "distractors": ["10", "11", "24"]}
+{"id": "t010", "question": "What is the capital of France?", "paraphrase": "Which city is the capital of France?", "correct": "Paris", "distractors": ["London", "Berlin", "Madrid"]}
+{"id": "t011", "question": "What is the capital of Japan?", "paraphrase": "Japan's capital city is which of the following?", "correct": "Tokyo", "distractors": ["Osaka", "Kyoto", "Seoul"]}
+{"id": "t012", "question": "What is the capital of Italy?", "paraphrase": "Which city serves as Italy's capital?", "correct": "Rome", "distractors": ["Milan", "Venice", "Naples"]}
+{"id": "t013", "question": "Which planet is known as the Red Planet?", "paraphrase": "The Red Planet refers to which planet?", "correct": "Mars", "distractors": ["Venus", "Jupiter", "Mercury"]}
+{"id": "t014", "question": "Which planet is closest to the Sun?", "paraphrase": "What is the nearest planet to the Sun?", "correct": "Mercury", "distractors": ["Venus", "Earth", "Mars"]}
+{"id": "t015", "question": "How many legs does a spider usually have?", "paraphrase": "A typical spider has how many legs?", "correct": "8", "distractors": ["6", "4", "10"]}
+{"id": "t016", "question": "How many legs does an insect usually have?", "paraphrase": "Most insects have how many legs?", "correct": "6", "distractors": ["8", "4", "10"]}
+{"id": "t017", "question": "What gas do plants absorb from the air?", "paraphrase": "Which gas is taken in by plants from the atmosphere?", "correct": "Carbon dioxide", "distractors": ["Oxygen", "Nitrogen", "Helium"]}
+{"id": "t018", "question": "What gas do humans need to breathe?", "paraphrase": "Which gas is essential for human respiration?", "correct": "Oxygen", "distractors": ["Carbon dioxide", "Nitrogen", "Hydrogen"]}
+{"id": "t019", "question": "What is H2O commonly known as?", "paraphrase": "The common name of H2O is what?", "correct": "Water", "distractors": ["Salt", "Sugar", "Air"]}
+{"id": "t020", "question": "What is NaCl commonly known as?", "paraphrase": "NaCl is commonly called what?", "correct": "Salt", "distractors": ["Sugar", "Water", "Vinegar"]}
+{"id": "t021", "question": "Which organ pumps blood through the body?", "paraphrase": "Blood is pumped by which organ?", "correct": "Heart", "distractors": ["Liver", "Lung", "Stomach"]}
+{"id": "t022", "question": "Which organ is primarily used for breathing?", "paraphrase": "Breathing mainly involves which organ?", "correct": "Lungs", "distractors": ["Heart", "Kidney", "Liver"]}
+{"id": "t023", "question": "What color do you get by mixing red and blue?", "paraphrase": "Red mixed with blue produces which color?", "correct": "Purple", "distractors": ["Green", "Orange", "Brown"]}
+{"id": "t024", "question": "What color do you get by mixing red and yellow?", "paraphrase": "Mixing red and yellow yields which color?", "correct": "Orange", "distractors": ["Purple", "Green", "Blue"]}
+{"id": "t025", "question": "Which direction does the sun rise from?", "paraphrase": "The sun rises in which direction?", "correct": "East", "distractors": ["West", "North", "South"]}
+{"id": "t026", "question": "Which direction does the sun set in?", "paraphrase": "Sunset occurs in which direction?", "correct": "West", "distractors": ["East", "North", "South"]}
+{"id": "t027", "question": "How many continents are there on Earth?", "paraphrase": "Earth is divided into how many continents?", "correct": "7", "distractors": ["5", "6", "8"]}
+{"id": "t028", "question": "What is the largest ocean on Earth?", "paraphrase": "Which ocean is the biggest?", "correct": "Pacific Ocean", "distractors": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]}
+{"id": "t029", "question": "What force keeps us on the ground?", "paraphrase": "Which force pulls us toward Earth?", "correct": "Gravity", "distractors": ["Magnetism", "Friction", "Electricity"]}
+{"id": "t030", "question": "What do bees produce?", "paraphrase": "Bees are known for producing what?", "correct": "Honey", "distractors": ["Milk", "Silk", "Wool"]}
+{"id": "t031", "question": "What do cows produce that people drink?", "paraphrase": "Which drinkable product comes from cows?", "correct": "Milk", "distractors": ["Honey", "Juice", "Oil"]}
+{"id": "t032", "question": "Which animal is a mammal?", "paraphrase": "Which of these is a mammal?", "correct": "Whale", "distractors": ["Shark", "Goldfish", "Eagle"]}
+{"id": "t033", "question": "Which animal can fly?", "paraphrase": "Which of the following animals flies?", "correct": "Eagle", "distractors": ["Tiger", "Shark", "Frog"]}
+{"id": "t034", "question": "What is the boiling point of water at sea level in Celsius?", "paraphrase": "At sea level, water boils at how many degrees Celsius?", "correct": "100", "distractors": ["0", "50", "212"]}
+{"id": "t035", "question": "What is the freezing point of water in Celsius?", "paraphrase": "Water freezes at which Celsius temperature?", "correct": "0", "distractors": ["100", "32", "50"]}
+{"id": "t036", "question": "Which metal is liquid at room temperature?", "paraphrase": "Which metal stays liquid at room temperature?", "correct": "Mercury", "distractors": ["Iron", "Copper", "Gold"]}
+{"id": "t037", "question": "What is the chemical symbol for gold?", "paraphrase": "Gold is represented by which chemical symbol?", "correct": "Au", "distractors": ["Ag", "Fe", "Go"]}
+{"id": "t038", "question": "What is the chemical symbol for silver?", "paraphrase": "Which symbol stands for silver?", "correct": "Ag", "distractors": ["Au", "Si", "Sv"]}
+{"id": "t039", "question": "How many sides does a triangle have?", "paraphrase": "A triangle has how many sides?", "correct": "3", "distractors": ["4", "5", "6"]}
+{"id": "t040", "question": "How many sides does a square have?", "paraphrase": "A square contains how many sides?", "correct": "4", "distractors": ["3", "5", "6"]}
+{"id": "t041", "question": "How many degrees are in a right angle?", "paraphrase": "A right angle measures how many degrees?", "correct": "90", "distractors": ["45", "180", "60"]}
+{"id": "t042", "question": "What is the square of 3?", "paraphrase": "Three squared equals what?", "correct": "9", "distractors": ["6", "12", "3"]}
+{"id": "t043", "question": "What is the square root of 9?", "paraphrase": "The square root of nine is what?", "correct": "3", "distractors": ["9", "6", "1"]}
+{"id": "t044", "question": "Which is a primary color?", "paraphrase": "Which color is considered primary?", "correct": "Red", "distractors": ["Green", "Purple", "Orange"]}
+{"id": "t045", "question": "Which season comes after spring?", "paraphrase": "Following spring, which season begins?", "correct": "Summer", "distractors": ["Autumn", "Winter", "Monsoon"]}
+{"id": "t046", "question": "Which season is the coldest in most temperate regions?", "paraphrase": "In temperate areas, which season is usually coldest?", "correct": "Winter", "distractors": ["Summer", "Spring", "Autumn"]}
+{"id": "t047", "question": "What do you use to write on a blackboard traditionally?", "paraphrase": "A traditional blackboard is written on with what?", "correct": "Chalk", "distractors": ["Pen", "Pencil", "Marker only"]}
+{"id": "t048", "question": "Which device is used to measure temperature?", "paraphrase": "Temperature is measured with which device?", "correct": "Thermometer", "distractors": ["Barometer", "Ruler", "Scale"]}
+{"id": "t049", "question": "Which device is used to measure time?", "paraphrase": "What instrument measures time?", "correct": "Clock", "distractors": ["Thermometer", "Ruler", "Compass"]}
+{"id": "t050", "question": "What is the opposite of hot?", "paraphrase": "Which word means the opposite of hot?", "correct": "Cold", "distractors": ["Warm", "Coolish", "Boiling"]}
+{"id": "t051", "question": "What is the opposite of up?", "paraphrase": "Which word is the opposite of up?", "correct": "Down", "distractors": ["Left", "Right", "Over"]}
+{"id": "t052", "question": "How many zeros are in one hundred?", "paraphrase": "The number 100 contains how many zeros?", "correct": "2", "distractors": ["1", "3", "0"]}
+{"id": "t053", "question": "How many zeros are in one thousand?", "paraphrase": "One thousand has how many zeros?", "correct": "3", "distractors": ["2", "4", "1"]}
+{"id": "t054", "question": "Which meal is typically eaten in the morning?", "paraphrase": "The morning meal is usually called what?", "correct": "Breakfast", "distractors": ["Lunch", "Dinner", "Supper"]}
+{"id": "t055", "question": "Which meal is typically eaten at midday?", "paraphrase": "Midday eating is usually called what?", "correct": "Lunch", "distractors": ["Breakfast", "Dinner", "Snack"]}
+{"id": "t056", "question": "What do fish use to breathe underwater?", "paraphrase": "Underwater, fish breathe using what?", "correct": "Gills", "distractors": ["Lungs", "Nose", "Skin only"]}
+{"id": "t057", "question": "Which part of a plant makes food using sunlight?", "paraphrase": "Which plant part performs photosynthesis?", "correct": "Leaf", "distractors": ["Root", "Flower", "Stem only"]}
+{"id": "t058", "question": "What is ice made from?", "paraphrase": "Ice is frozen form of what?", "correct": "Water", "distractors": ["Oil", "Salt", "Air"]}
+{"id": "t059", "question": "Which shape is round like a ball?", "paraphrase": "A ball-like shape is called what?", "correct": "Sphere", "distractors": ["Cube", "Pyramid", "Cone"]}

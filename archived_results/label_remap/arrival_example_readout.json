@@ -1,0 +1,118 @@
+{
+  "family": "arrival-00",
+  "conditions": [
+    {
+      "prompt": "Choose the correct option. Give its letter.\nThe runners arrived in this order: Sam, Jack, Pia, Hugo.\nQuestion: Who arrived first?\nA. Sam\nB. Jack\nC. Hugo\nD. Pia\nAnswer:",
+      "gold": "A",
+      "token_count": 50,
+      "answer_token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "full_vocab_probs": [
+        0.9093145728111267,
+        0.004448323976248503,
+        0.007427705451846123,
+        0.002471500774845481
+      ],
+      "candidate_probs": [
+        0.9844666719436646,
+        0.00481596402823925,
+        0.008041583001613617,
+        0.0026757626328617334
+      ],
+      "candidate_prediction": "A",
+      "greedy_token": " A"
+    },
+    {
+      "prompt": "Choose the correct option. Give its letter.\nThe runners arrived in this order: Sam, Jack, Pia, Hugo.\nQuestion: Who arrived first?\nB. Sam\nA. Jack\nC. Hugo\nD. Pia\nAnswer:",
+      "gold": "B",
+      "token_count": 50,
+      "answer_token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "full_vocab_probs": [
+        0.0017949969042092562,
+        0.9401426315307617,
+        0.004748964216560125,
+        0.005799617152661085
+      ],
+      "candidate_probs": [
+        0.0018845385638996959,
+        0.9870406985282898,
+        0.0049858614802360535,
+        0.006088925059884787
+      ],
+      "candidate_prediction": "B",
+      "greedy_token": " B"
+    },
+    {
+      "prompt": "Choose the correct option. Give its letter.\nThe runners arrived in this order: Sam, Jack, Pia, Hugo.\nQuestion: Who arrived first?\nA. Sam\nB. Jack\nD. Hugo\nC. Pia\nAnswer:",
+      "gold": "A",
+      "token_count": 50,
+      "answer_token_ids": [
+        362,
+        425,
+        356,
+        422
+      ],
+      "full_vocab_probs": [
+        0.9102134704589844,
+        0.005545434076339006,
+        0.004828637465834618,
+        0.00689224898815155
+      ],
+      "candidate_probs": [
+        0.9813836216926575,
+        0.0059790355153381824,
+        0.005206191912293434,
+        0.00743115833029151
+      ],
+      "candidate_prediction": "A",
+      "greedy_token": " A"
+    }
+  ],
+  "drift": {
+    "last_block_input_mean": {
+      "gold_swap": 0.0003491640090942383,
+      "distractor_swap": 8.666515350341797e-05
+    },
+    "last_block_input_last": {
+      "gold_swap": 0.026680171489715576,
+      "distractor_swap": 0.0029570460319519043
+    },
+    "last_block_value_last": {
+      "gold_swap": 0.10519766807556152,
+      "distractor_swap": 0.013074696063995361
+    },
+    "last_block_value_mean": {
+      "gold_swap": 0.005644083023071289,
+      "distractor_swap": 0.0015386343002319336
+    },
+    "last_block_attention_mean": {
+      "gold_swap": 0.003597259521484375,
+      "distractor_swap": 0.0009568333625793457
+    },
+    "last_block_attention_last": {
+      "gold_swap": 0.05900841951370239,
+      "distractor_swap": 0.02431654930114746
+    },
+    "final_hidden_mean": {
+      "gold_swap": 0.0023245811462402344,
+      "distractor_swap": 0.0006526708602905273
+    },
+    "final_hidden_last": {
+      "gold_swap": 0.04032200574874878,
+      "distractor_swap": 0.005507946014404297
+    },
+    "value_top_quarter_mean": {
+      "gold_swap": 0.005937457084655762,
+      "distractor_swap": 0.001836240291595459
+    }
+  }
+}
