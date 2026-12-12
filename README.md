@@ -1,11 +1,15 @@
-# mcq-embed-bias
+﻿# mcq-embed-bias
 
 Code and data for probing whether frozen decoder-only LLM sentence representations
 follow **answer labels / output symbols** more than question semantics on MCQ-style prompts.
 
+Paper PDF: [`paper.pdf`](./paper.pdf)  
+(*An Exploratory Study of Representation Sensitivity to Answer-Label Assignment*)
+
 ## Contents
 
 ```
+paper.pdf                              # manuscript PDF
 data/
   pilot_60/triplets.jsonl              # 60 project-authored items
   label_remap/families_dev120.jsonl    # 120 synthetic families (seed 20261210)
@@ -83,4 +87,13 @@ python analyze.py ../../outputs/run_a ../../outputs/run_b --out ../../outputs/pa
 
 ## Citation
 
-Please cite the accompanying paper/preprint when available.
+If you use this code or data, please cite:
+
+```bibtex
+@article{tian2025mcqembed,
+  title={An Exploratory Study of Representation Sensitivity to Answer-Label Assignment},
+  author={Tian, Jiaming},
+  year={2025},
+  note={Preprint. PDF: https://github.com/minger-hsxz/mcq-embed-bias/blob/main/paper.pdf}
+}
+```
